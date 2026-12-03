@@ -18,8 +18,8 @@
   <script src="../js/aos.js"></script>
   <script src="../js/sub.js"></script>
   <script src="../js/common.js"></script>
-  <link rel="shortcut icon" href="../images/common/favicon.ico" type="image/x-icon">
-  <link rel="icon" href="../images/common/favicon.ico" type="image/x-icon">  
+  <link rel="shortcut icon" href="../images/main/logo.png" type="image/png">
+  <link rel="icon" href="../images/main/logo.png" type="image/png">  
   <title>제품소개-외장타일-포스톤블럭</title>
 </head>
 <body>
@@ -32,14 +32,14 @@
       <nav>
         <ul class="gnb">
           <li>
-            <a href="#">제품소개</a>
+            <a href="../01_products/01_01tile.html">제품소개</a>
             <ul class="sub_menu">
               <li><a href="../01_products/01_01tile.html">외장타일</a></li>
               <li><a href="../01_products/02_01tile.html">수입타일</a></li>
             </ul>
           </li>
           <li>
-            <a href="#">제품정보</a>
+            <a href="../02_productinfo/01_testreport.html">제품정보</a>
             <ul class="sub_menu">
               <li><a href="../02_productinfo/01_testreport.html">시험성적서</a></li>
               <li><a href="../02_productinfo/02_certificate.html">인증서</a></li>
@@ -47,14 +47,14 @@
             </ul>
           </li>
           <li>
-            <a href="#">시공납품</a>
+            <a href="../03_construction/01_productcus.html">시공납품</a>
             <ul class="sub_menu">
               <li><a href="../03_construction/01_productcus.html">납품실적</a></li>
               <li><a href="../03_construction/02_productgallery.html">시공사진</a></li>
             </ul>
           </li>
           <li>
-            <a href="#">회사소개</a>
+            <a href="../04_about/01_ceo.html">회사소개</a>
             <ul class="sub_menu">
               <li><a href="../04_about/01_ceo.html">CEO인사말</a></li>
               <li><a href="../04_about/02_history.html">회사연혁</a></li>
@@ -66,12 +66,12 @@
             </ul>
           </li>
           <li>
-            <a href="#">고객지원</a>
+            <a href="../05_customer/01_inquiry.html">고객지원</a>
             <ul class="sub_menu">
               <li><a href="../05_customer/01_inquiry.html">고객문의</a></li>
               <li><a href="../05_customer/02_agency.html">대리점</a></li>
               <li><a href="../05_customer/03_contact.html">담당자안내</a></li>
-              <li class="calc_link"><a href="#">면적계산기</a></li>
+              <li class="calc_link"><a href="#area-calculator">면적계산기</a></li>
             </ul>
           </li>
         </ul>
@@ -79,13 +79,15 @@
       <!--header_right-->
       <div class="header_right">       
         <div class="global">
-          <a href="#" target="_blank"><img src="../images/main/icon_global.png" alt="글로벌 아이콘"></a>
+          <a href="https://hkc6700.gobizkorea.com/mini/site/companyProfile.do" lang="en"><img src="../images/main/icon_global.png" alt="Company profile in English"></a>
         </div>
         <div class="media_menu">
-          <span></span>
-          <span></span>
-          <span></span>
-          <ul class="media_gnb">
+          <button type="button" class="hamburger" aria-label="전체 메뉴" aria-controls="mobile-menu" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+          <ul class="media_gnb" id="mobile-menu" inert>
             <li>
               <a href="#">제품소개</a>
               <ul class="media_submenu">
@@ -126,7 +128,7 @@
                 <li><a href="../05_customer/01_inquiry.html">고객문의</a></li>
                 <li><a href="../05_customer/02_agency.html">대리점</a></li>
                 <li><a href="../05_customer/03_contact.html">담당자안내</a></li>
-                <li class="calc_link"><a href="#">면적계산기</a></li>
+                <li class="calc_link"><a href="#area-calculator">면적계산기</a></li>
               </ul>
             </li>
           </ul>
@@ -586,12 +588,10 @@
         <form>
           <div class="search_box">
             <div class="select_area">
-              <select name="search_list">
-                <option>제목</option>
-                <option>내용</option>
-                <option>제목+내용</option>
-                <option>회원아이디</option>
-                <option>글쓴이</option>
+              <select name="search_list" aria-label="검색 기준">
+                <option value="title">제목</option>
+                <option value="details">내용</option>
+                <option value="all">제목+내용</option>
               </select>
             </div>
             <div class="submit_box">
@@ -603,7 +603,7 @@
       </div>   
       <ul class="gallery">
         <li>
-          <a href="../01_products/view.html">
+          <a href="../images/sub/01_products/01_03tile/01_03tile_gall_img01.jpg" data-photo>
             <span class="img"><img src="../images/sub/01_products/01_03tile/01_03tile_gall_img01.jpg" alt=""></span>
             <div class="txt">
               <p>적용타일 PBN2135 &lpar;COLOR 100,202,306&rpar;</p>
@@ -612,7 +612,7 @@
           </a>
         </li>
         <li>
-          <a href="#">
+          <a href="../images/sub/01_products/01_03tile/01_03tile_gall_img02.jpg" data-photo>
             <span class="img"><img src="../images/sub/01_products/01_03tile/01_03tile_gall_img02.jpg" alt=""></span>
             <div class="txt">
               <p>적용타일 PBN2135 &lpar;COLOR 100,202,711&rpar;</p>
@@ -621,7 +621,7 @@
           </a>
         </li>
         <li>
-          <a href="#">
+          <a href="../images/sub/01_products/01_03tile/01_03tile_gall_img03.jpg" data-photo>
             <span class="img"><img src="../images/sub/01_products/01_03tile/01_03tile_gall_img03.jpg" alt=""></span>
             <div class="txt">
               <p>적용타일 PBN1035, 2135&lpar;COLOR 100,711&rpar;</p>
@@ -630,7 +630,7 @@
           </a>
         </li>
         <li>
-          <a href="#">
+          <a href="../images/sub/01_products/01_03tile/01_03tile_gall_img04.jpg" data-photo>
             <span class="img"><img src="../images/sub/01_products/01_03tile/01_03tile_gall_img04.jpg" alt=""></span>
             <div class="txt">
               <p>적용타일 PBN2135 &lpar;COLOR 100,711&rpar;</p>
@@ -639,7 +639,7 @@
           </a>
         </li>
         <li>
-          <a href="#">
+          <a href="../images/sub/01_products/01_03tile/01_03tile_gall_img05.jpg" data-photo>
             <span class="img"><img src="../images/sub/01_products/01_03tile/01_03tile_gall_img05.jpg" alt=""></span>
             <div class="txt">
               <p>적용타일 PBN2135 &lpar;COLOR 100,306,313,406&rpar;</p>
@@ -648,7 +648,7 @@
           </a>
         </li>
         <li>
-          <a href="#">
+          <a href="../images/sub/01_products/01_03tile/01_03tile_gall_img06.jpg" data-photo>
             <span class="img"><img src="../images/sub/01_products/01_03tile/01_03tile_gall_img06.jpg" alt=""></span>
             <div class="txt">
               <p>적용타일 PBN1035 &lpar;COLOR 100,711&rpar;</p>
@@ -661,44 +661,37 @@
       <div class="button_wrap">
         <button type="button" class="list_btn" onclick="location.href='../01_products/write.html'" >글쓰기</button>      
       <!--페이징-->
-      <ul class="paging">
-        <li><a href="#none">&lt;</a></li>
-        <li class="on"><a href="#none">1</a></li>
-        <li><a href="#none">2</a></li>
-        <li><a href="#none">3</a></li>
-        <li><a href="#none">4</a></li>
-        <li><a href="#none">&gt;</a></li>        
-      </ul>      
+      <ul class="paging" aria-label="페이지 선택" hidden></ul>      
     </section>
     <!--위로가기-->
     <div class="btn_top">
       <a href="#wrap">Top</a>
     </div>
     <!--면적계산기-->
-    <div class="calc_popup">
+    <div class="calc_popup" id="area-calculator" role="dialog" aria-modal="true" aria-labelledby="calc-title">
       <div class="calcpop_wrap">
-        <span class="mo_close"></span>
-        <div class="calc_head">면적계산기</div>
+        <button type="button" class="mo_close" aria-label="면적계산기 닫기"></button>
+        <div class="calc_head" id="calc-title">면적계산기</div>
         <div class="calc_content">
           <table>
             <caption>넓이단위변환</caption>
             <tbody>
               <tr>
                 <th scope="row" abbr="평 → m²"><span>평 → m²</span></th>
-                <td class="tdm"><input type="text" id="p1"> 평</td>
-                <td class="cen"><a href="javascript:;" id="btn01">변환</a></td>
-                <td class="tdm"><input type="text" id="m1"> 평방미터(m²)</td>
+                <td class="tdm"><input type="number" id="p1" aria-label="평 입력" inputmode="decimal" min="0" step="any" required> 평</td>
+                <td class="cen"><button type="button" id="btn01">변환</button></td>
+                <td class="tdm"><input type="number" id="m1" aria-label="제곱미터 결과" readonly> <span class="calc_unit">평방미터(m²)</span></td>
               </tr>
               <tr>
                 <th scope="row" abbr="m² → 평"><span>m² → 평</span></th>
-                <td class="tdm"><input type="text" id="m2" > 평방미터(m²)</td>
-                <td class="cen"><a href="javascript:;" id="btn02">변환</a></td>
-                <td class="tdm"><input type="text" id="p2"> 평</td>
+                <td class="tdm"><input type="number" id="m2" aria-label="제곱미터 입력" inputmode="decimal" min="0" step="any" required> <span class="calc_unit">평방미터(m²)</span></td>
+                <td class="cen"><button type="button" id="btn02">변환</button></td>
+                <td class="tdm"><input type="number" id="p2" aria-label="평 결과" readonly> 평</td>
               </tr>
             </tbody>
           </table>
-          <div class="close">닫기</div>
         </div>
+        <button type="button" class="close">닫기</button>
       </div>
     </div>
     <!--//면적계산기-->    
