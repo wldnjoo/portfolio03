@@ -12,8 +12,8 @@
   <link rel="stylesheet" href="css/main.css">
   <link rel="stylesheet" href="css/swiper-bundle.min.css">
   <link rel="stylesheet" href="css/aos.css">
-  <link rel="shortcut icon" href="images/common/favicon.ico" type="image/x-icon">
-  <link rel="icon" href="images/common/favicon.ico" type="image/x-icon"> 
+  <link rel="shortcut icon" href="images/main/logo.png" type="image/png">
+  <link rel="icon" href="images/main/logo.png" type="image/png"> 
   <title>한국요업</title>
 </head>
 <body>
@@ -24,29 +24,29 @@
         <nav>
           <ul class="gnb">
             <li>
-              <a href="#">제품소개</a>
+              <a href="01_products/01_01tile.html">제품소개</a>
               <ul class="sub_menu">
                 <li><a href="01_products/01_01tile.html">외장타일</a></li>
-                <li><a href="01_products/01_02tile.html">수입타일</a></li>
+                <li><a href="01_products/02_01tile.html">수입타일</a></li>
               </ul>
             </li>
             <li>
-              <a href="#">제품정보</a>
+              <a href="02_productinfo/01_testreport.html">제품정보</a>
               <ul class="sub_menu">
-                <li><a href="02_productinfo/01_testreport">시험성적서</a></li>
+                <li><a href="02_productinfo/01_testreport.html">시험성적서</a></li>
                 <li><a href="02_productinfo/02_certificate.html">인증서</a></li>
                 <li><a href="02_productinfo/03_colorsize.html">제품규격</a></li>
               </ul>
             </li>
             <li>
-              <a href="#">시공납품</a>
+              <a href="03_construction/01_productcus.html">시공납품</a>
               <ul class="sub_menu">
                 <li><a href="03_construction/01_productcus.html">납품실적</a></li>
                 <li><a href="03_construction/02_productgallery.html">시공사진</a></li>
               </ul>
             </li>
             <li>
-              <a href="#">회사소개</a>
+              <a href="04_about/01_ceo.html">회사소개</a>
               <ul class="sub_menu">
                 <li><a href="04_about/01_ceo.html">CEO인사말</a></li>
                 <li><a href="04_about/02_history.html">회사연혁</a></li>
@@ -58,25 +58,25 @@
               </ul>
             </li>
             <li>
-              <a href="#">고객지원</a>
+              <a href="05_customer/01_inquiry.html">고객지원</a>
               <ul class="sub_menu">
                 <li><a href="05_customer/01_inquiry.html">고객문의</a></li>
                 <li><a href="05_customer/02_agency.html">대리점</a></li>
                 <li><a href="05_customer/03_contact.html">담당자안내</a></li>
-                <li class="calc_link"><a href="#">면적계산기</a></li>
+                <li class="calc_link"><a href="#area-calculator">면적계산기</a></li>
               </ul>
             </li>
           </ul>
         </nav>
         <div class="header_right">
-          <div class="global"><a href="#"><img src="images/main/icon_global.png" alt="글로벌 아이콘"></a></div>
+          <div class="global"><a href="https://hkc6700.gobizkorea.com/mini/site/companyProfile.do" lang="en"><img src="images/main/icon_global.png" alt="Company profile in English"></a></div>
           <div class="media_menu">
-            <div class="hamburger">
+            <button type="button" class="hamburger" aria-label="전체 메뉴" aria-controls="mobile-menu" aria-expanded="false">
               <span></span>
               <span></span>
               <span></span>
-            </div>
-            <ul class="media_gnb">
+            </button>
+            <ul class="media_gnb" id="mobile-menu" inert>
               <li>
                 <a href="#">제품소개</a>
                 <ul class="media_submenu">
@@ -117,7 +117,7 @@
                   <li><a href="05_customer/01_inquiry.html">고객문의</a></li>
                   <li><a href="05_customer/02_agency.html">대리점</a></li>
                   <li><a href="05_customer/03_contact.html">담당자안내</a></li>
-                  <li class="calc_link"><a href="#">면적계산기</a></li>
+                  <li class="calc_link"><a href="#area-calculator">면적계산기</a></li>
                 </ul>
               </li>
             </ul>
@@ -128,7 +128,7 @@
       <div class="media_submenu_bg"></div>
     </header>
     <main id="main">
-      <div id="visial">
+      <div id="visual">
         <div class="swiper main_visual">
           <ul class="swiper-wrapper">
             <li class="swiper-slide visual01">
@@ -171,8 +171,8 @@
         <div class="product_title section_title inner">
           <h3>PRODUCT</h3>
           <ul class="tabs">
-            <li class="on">외장타일</li>
-            <li>수입타일</li>
+            <li class="on"><button type="button" aria-pressed="true">외장타일</button></li>
+            <li><button type="button" aria-pressed="false">수입타일</button></li>
           </ul>
         </div>
         <!--외장타일 영역-->
@@ -261,7 +261,7 @@
             </div>
           </div>
           <!--수입타일 영역-->
-          <div class="swiper product_box">
+          <div class="swiper product_box" hidden>
             <div class="swiper-wrapper product_oem">
               <div class="swiper-slide slide_box">
                 <a href="01_products/02_01tile.html">
@@ -337,7 +337,7 @@
             <div class="swiper-button-prev"><img src="images/common/btn_slide_left.png" alt="왼쪽 슬라이드 버튼"></div>
             <div class="swiper-button-next"><img src="images/common/btn_slide_right.png" alt="오른쪽 슬라이드 버튼"></div>
           </div>
-          <div class="product_arrow proarrow02">
+          <div class="product_arrow proarrow02" hidden>
             <div class="swiper-button-prev"><img src="images/common/btn_slide_left.png" alt="왼쪽 슬라이드 버튼"></div>
             <div class="swiper-button-next"><img src="images/common/btn_slide_right.png" alt="오른쪽 슬라이드 버튼"></div>
           </div>
@@ -355,40 +355,46 @@
                   <!--메이드 +버튼-->
                   <div class="made_add">
                     <div>
-                      <div class="add_btn">+</div>
-                      <a href="01_products/02_03tile.html" class="made_infor infor_media">
-                        <img src="images/main/made01_tile01.jpg" alt="KC100">
-                        <div class="infor_text">
-                          <p>석재 타일 / 수입타일 (OEM)</p>
-                          <span>KC100</span>
-                        </div>
-                        <img src="images/main/direct_btn.png" alt="바로가기버튼" class="arrow">
-                        <div class="close">닫기</div>
-                      </a>
+                      <button type="button" class="add_btn" aria-label="KC100 제품 정보" aria-expanded="false">+</button>
+                      <div class="made_infor infor_media" hidden>
+                        <a href="01_products/02_03tile.html">
+                          <img src="images/main/made01_tile01.jpg" alt="KC100">
+                          <div class="infor_text">
+                            <p>석재 타일 / 수입타일 (OEM)</p>
+                            <span>KC100</span>
+                          </div>
+                          <img src="images/main/direct_btn.png" alt="바로가기버튼" class="arrow">
+                        </a>
+                        <button type="button" class="close">닫기</button>
+                      </div>
                     </div>
                     <div>
-                      <div class="add_btn">+</div>
-                      <a href="01_products/02_03tile.html" class="made_infor infor_media">
-                        <img src="images/main/made01_tile02.jpg" alt="KC802">
-                        <div class="infor_text">
-                          <p>석재 타일 / 수입타일 (OEM)</p>
-                          <span>KC802</span>
-                        </div>
-                        <img src="images/main/direct_btn.png" alt="바로가기버튼" class="arrow">
-                        <div class="close">닫기</div>
-                      </a>
+                      <button type="button" class="add_btn" aria-label="KC802 제품 정보" aria-expanded="false">+</button>
+                      <div class="made_infor infor_media" hidden>
+                        <a href="01_products/02_03tile.html">
+                          <img src="images/main/made01_tile02.jpg" alt="KC802">
+                          <div class="infor_text">
+                            <p>석재 타일 / 수입타일 (OEM)</p>
+                            <span>KC802</span>
+                          </div>
+                          <img src="images/main/direct_btn.png" alt="바로가기버튼" class="arrow">
+                        </a>
+                        <button type="button" class="close">닫기</button>
+                      </div>
                     </div>
                     <div>
-                      <div class="add_btn">+</div>
-                      <a href="01_products/02_03tile.html" class="made_infor infor_media">
-                        <img src="images/main/made01_tile03.jpg" alt="KC711">
-                        <div class="infor_text">
-                          <p>석재 타일 / 수입타일 (OEM)</p>
-                          <span>KC711</span>
-                        </div>
-                        <img src="images/main/direct_btn.png" alt="바로가기버튼" class="arrow">
-                        <div class="close">닫기</div>
-                      </a>
+                      <button type="button" class="add_btn" aria-label="KC711 제품 정보" aria-expanded="false">+</button>
+                      <div class="made_infor infor_media" hidden>
+                        <a href="01_products/02_03tile.html">
+                          <img src="images/main/made01_tile03.jpg" alt="KC711">
+                          <div class="infor_text">
+                            <p>석재 타일 / 수입타일 (OEM)</p>
+                            <span>KC711</span>
+                          </div>
+                          <img src="images/main/direct_btn.png" alt="바로가기버튼" class="arrow">
+                        </a>
+                        <button type="button" class="close">닫기</button>
+                      </div>
                     </div>
                   </div>
                 </div>
@@ -399,16 +405,22 @@
                   </div>
                   <ul class="made_tile">
                     <li>
-                      <img src="images/main/made01_tile01.jpg" alt="KC100">
-                      <p>KC100</p>
+                      <button type="button">
+                        <img src="images/main/made01_tile01.jpg" alt="KC100">
+                        <span>KC100</span>
+                      </button>
                     </li>
                     <li>
-                      <img src="images/main/made01_tile02.jpg" alt="KC802">
-                      <p>KC802</p>
+                      <button type="button">
+                        <img src="images/main/made01_tile02.jpg" alt="KC802">
+                        <span>KC802</span>
+                      </button>
                     </li>
                     <li>
-                      <img src="images/main/made01_tile03.jpg" alt="KC711">
-                      <p>KC711</p>
+                      <button type="button">
+                        <img src="images/main/made01_tile03.jpg" alt="KC711">
+                        <span>KC711</span>
+                      </button>
                     </li>
                   </ul>
                 </div>
@@ -419,28 +431,32 @@
                   <!--메이드 +버튼-->
                   <div class="made_add">
                     <div>
-                      <div class="add_btn">+</div>
-                      <a href="01_products/02_03tile.html" class="made_infor infor_media">
-                        <img src="images/main/made02_tile01.jpg" alt="Pier gray">
-                        <div class="infor_text">
-                          <p>벽 타일 / 수입타일 (OEM)</p>
-                          <span>Pier gray</span>
-                        </div>
-                        <img src="images/main/direct_btn.png" alt="바로가기버튼" class="arrow">
-                        <div class="close">닫기</div>
-                      </a>
+                      <button type="button" class="add_btn" aria-label="Pier gray 제품 정보" aria-expanded="false">+</button>
+                      <div class="made_infor infor_media" hidden>
+                        <a href="01_products/02_03tile.html">
+                          <img src="images/main/made02_tile01.jpg" alt="Pier gray">
+                          <div class="infor_text">
+                            <p>벽 타일 / 수입타일 (OEM)</p>
+                            <span>Pier gray</span>
+                          </div>
+                          <img src="images/main/direct_btn.png" alt="바로가기버튼" class="arrow">
+                        </a>
+                        <button type="button" class="close">닫기</button>
+                      </div>
                     </div>
                     <div>
-                      <div class="add_btn">+</div>
-                      <a href="01_products/02_03tile.html" class="made_infor infor_media">
-                        <img src="images/main/made02_tile02.jpg" alt="Pier dark gray">
-                        <div class="infor_text">
-                          <p>벽 타일 / 수입타일 (OEM)</p>
-                          <span>Pier dark gray</span>
-                        </div>
-                        <img src="images/main/direct_btn.png" alt="바로가기버튼" class="arrow">
-                        <div class="close">닫기</div>
-                      </a>
+                      <button type="button" class="add_btn" aria-label="Pier dark gray 제품 정보" aria-expanded="false">+</button>
+                      <div class="made_infor infor_media" hidden>
+                        <a href="01_products/02_03tile.html">
+                          <img src="images/main/made02_tile02.jpg" alt="Pier dark gray">
+                          <div class="infor_text">
+                            <p>벽 타일 / 수입타일 (OEM)</p>
+                            <span>Pier dark gray</span>
+                          </div>
+                          <img src="images/main/direct_btn.png" alt="바로가기버튼" class="arrow">
+                        </a>
+                        <button type="button" class="close">닫기</button>
+                      </div>
                     </div>
                   </div>
                 </div>
@@ -451,16 +467,16 @@
                   </div>
                   <ul class="made_tile">
                     <li>
-                      <div>
+                      <button type="button">
                         <img src="images/main/made02_tile01.jpg" alt="Pier gray">
-                      </div>
-                      <p>KC100</p>
+                        <span>KC100</span>
+                      </button>
                     </li>
                     <li>
-                      <div>
+                      <button type="button">
                         <img src="images/main/made02_tile02.jpg" alt="Pier dark gray">
-                      </div>
-                      <p>KC802</p>
+                        <span>KC802</span>
+                      </button>
                     </li>
                   </ul>
                 </div>
@@ -471,40 +487,46 @@
                   <!--메이드 +버튼-->
                   <div class="made_add">
                     <div>
-                      <div class="add_btn">+</div>
-                      <a href="01_products/01_01tile.html" class="made_infor infor_media">
-                        <img src="images/main/made03_tile01.jpg" alt="203">
-                        <div class="infor_text">
-                          <p>석재 타일</p>
-                          <span>203</span>
-                        </div>
-                        <img src="images/main/direct_btn.png" alt="바로가기버튼" class="arrow">
-                        <div class="close">닫기</div>
-                      </a>
+                      <button type="button" class="add_btn" aria-label="203 제품 정보" aria-expanded="false">+</button>
+                      <div class="made_infor infor_media" hidden>
+                        <a href="01_products/01_01tile.html">
+                          <img src="images/main/made03_tile01.jpg" alt="203">
+                          <div class="infor_text">
+                            <p>석재 타일</p>
+                            <span>203</span>
+                          </div>
+                          <img src="images/main/direct_btn.png" alt="바로가기버튼" class="arrow">
+                        </a>
+                        <button type="button" class="close">닫기</button>
+                      </div>
                     </div>
                     <div>
-                      <div class="add_btn">+</div>
-                      <a href="01_products/01_01tile.html" class="made_infor infor_media">
-                        <img src="images/main/made03_tile02.jpg" alt="711">
-                        <div class="infor_text">
-                          <p>석재 타일</p>
-                          <span>711</span>
-                        </div>
-                        <img src="images/main/direct_btn.png" alt="바로가기버튼" class="arrow">
-                        <div class="close">닫기</div>
-                      </a>
+                      <button type="button" class="add_btn" aria-label="711 제품 정보" aria-expanded="false">+</button>
+                      <div class="made_infor infor_media" hidden>
+                        <a href="01_products/01_01tile.html">
+                          <img src="images/main/made03_tile02.jpg" alt="711">
+                          <div class="infor_text">
+                            <p>석재 타일</p>
+                            <span>711</span>
+                          </div>
+                          <img src="images/main/direct_btn.png" alt="바로가기버튼" class="arrow">
+                        </a>
+                        <button type="button" class="close">닫기</button>
+                      </div>
                     </div>
                     <div>
-                      <div class="add_btn">+</div>
-                      <a href="01_products/01_01tile.html" class="made_infor infor_media">
-                        <img src="images/main/made03_tile03.jpg" alt="KC GR300">
-                        <div class="infor_text">
-                          <p>석재 타일</p>
-                          <span>KC GR300</span>
-                        </div>
-                        <img src="images/main/direct_btn.png" alt="바로가기버튼" class="arrow">
-                        <div class="close">닫기</div>
-                      </a>
+                      <button type="button" class="add_btn" aria-label="KC GR300 제품 정보" aria-expanded="false">+</button>
+                      <div class="made_infor infor_media" hidden>
+                        <a href="01_products/01_01tile.html">
+                          <img src="images/main/made03_tile03.jpg" alt="KC GR300">
+                          <div class="infor_text">
+                            <p>석재 타일</p>
+                            <span>KC GR300</span>
+                          </div>
+                          <img src="images/main/direct_btn.png" alt="바로가기버튼" class="arrow">
+                        </a>
+                        <button type="button" class="close">닫기</button>
+                      </div>
                     </div>
                   </div>
                 </div>
@@ -515,16 +537,22 @@
                   </div>
                   <ul class="made_tile">
                     <li>
-                      <img src="images/main/made03_tile01.jpg" alt="203">
-                      <p>203</p>
+                      <button type="button">
+                        <img src="images/main/made03_tile01.jpg" alt="203">
+                        <span>203</span>
+                      </button>
                     </li>
                     <li>
-                      <img src="images/main/made03_tile02.jpg" alt="711">
-                      <p>711</p>
+                      <button type="button">
+                        <img src="images/main/made03_tile02.jpg" alt="711">
+                        <span>711</span>
+                      </button>
                     </li>
                     <li>
-                      <img src="images/main/made03_tile03.jpg" alt="KC GR300">
-                      <p>KC GR300</p>
+                      <button type="button">
+                        <img src="images/main/made03_tile03.jpg" alt="KC GR300">
+                        <span>KC GR300</span>
+                      </button>
                     </li>
                   </ul>
                 </div>
@@ -713,25 +741,25 @@
           <a href="05_customer/01_inquiry.html" class="more_btn">VIEW MORE</a>
           <ul class="inquiry_list">
             <li>
-              <a href="#">
+              <a href="05_customer/view.html">
                 <p>안전타일 점형 - 일반(민자)타입 , 논슬립(미끄럼 방지)타입</p>
                 <span>2025-06-30</span>
               </a>
             </li>
             <li>
-              <a href="#">
+              <a href="05_customer/password.html?post=343">
                 <p>재입고일정 문의<img src="images/main/icon_lock.png" alt="잠금아이콘"></p>
                 <span>2025-06-24</span>
               </a>
             </li>
             <li>
-              <a href="#">
+              <a href="05_customer/password.html?post=341">
                 <p>견적 단가 문의<img src="images/main/icon_lock.png" alt="잠금아이콘"></p>
                 <span>2025-06-20</span>
               </a>
             </li>
             <li>
-              <a href="#">
+              <a href="05_customer/01_inquiry.html#inquiry-337">
                 <p>바닥 석재타일 견적 요청의 건</p>
                 <span>2025-03-21</span>
               </a>
@@ -739,41 +767,41 @@
           </ul>
         </div>
         <div class="helpful">
-          <div class="calc help">
-            <p>면적 계산기</p>
+          <button type="button" class="calc help" aria-haspopup="dialog">
+            <span>면적 계산기</span>
             <i>고객님의 편리함을 위해</i>
-          </div>
-          <div class="calc_popup">
+          </button>
+          <div class="calc_popup" id="area-calculator" role="dialog" aria-modal="true" aria-labelledby="calc-title">
             <div class="calcpop_wrap">
-              <span class="mo_close"></span>
-              <div class="calc_head">면적계산기</div>
+              <button type="button" class="mo_close" aria-label="면적계산기 닫기"></button>
+              <div class="calc_head" id="calc-title">면적계산기</div>
               <div class="calc_content">
                 <table>
                   <caption>넓이단위변환</caption>
                   <tbody>
                     <tr>
                       <th scope="row" abbr="평 → m²"><span>평 → m²</span></th>
-                      <td class="tdm"><input type="text" id="p1"> 평</td>
-                      <td class="cen"><a href="javascript:;" id="btn01">변환</a></td>
-                      <td class="tdm"><input type="text" id="m1"> 평방미터(m²)</td>
+                      <td class="tdm"><input type="number" id="p1" aria-label="평 입력" inputmode="decimal" min="0" step="any" required> 평</td>
+                      <td class="cen"><button type="button" id="btn01">변환</button></td>
+                      <td class="tdm"><input type="number" id="m1" aria-label="제곱미터 결과" readonly> <span class="calc_unit">평방미터(m²)</span></td>
                     </tr>
                     <tr>
                       <th scope="row" abbr="m² → 평"><span>m² → 평</span></th>
-                      <td class="tdm"><input type="text" id="m2" > 평방미터(m²)</td>
-                      <td class="cen"><a href="javascript:;" id="btn02">변환</a></td>
-                      <td class="tdm"><input type="text" id="p2"> 평</td>
+                      <td class="tdm"><input type="number" id="m2" aria-label="제곱미터 입력" inputmode="decimal" min="0" step="any" required> <span class="calc_unit">평방미터(m²)</span></td>
+                      <td class="cen"><button type="button" id="btn02">변환</button></td>
+                      <td class="tdm"><input type="number" id="p2" aria-label="평 결과" readonly> 평</td>
                     </tr>
                   </tbody>
                 </table>
-                <div class="close">닫기</div>
               </div>
+              <button type="button" class="close">닫기</button>
             </div>
           </div>
           <div class="call help">
             <p>울산 본사</p>
-            <strong>052.237.6700</strong>
+            <strong><a href="tel:0522376700">052.237.6700</a></strong>
             <p>서울 영업 본부</p>
-            <i>02.542.6701</i>
+            <i><a href="tel:025426701">02.542.6701</a></i>
           </div>
         </div>
       </section>
