@@ -169,7 +169,16 @@
   user-select: none; 
 }
 
-#main .product .product_title .tabs li {
+#main .product .product_title .tabs li button {
+  display: block;
+  width: 100%;
+  height: 100%;
+  color: inherit;
+  border-radius: inherit;
+  cursor: pointer;
+}
+
+#main .product .product_title .tabs li button {
   padding: 15px 38px;
   font-size: 2.0rem;
 }
@@ -249,10 +258,17 @@
   /* margin: 0 180px; */
   margin: 0 auto;
   width: 1496px;
+  max-width: calc(100% - 44px);
 }
 
 #main .product .product_arrow .swiper-button-prev::after, #main .product .product_arrow .swiper-button-next::after {
   display: none;
+}
+
+#main .product .product_arrow .swiper-button-prev,
+#main .product .product_arrow .swiper-button-next {
+  width: 45px;
+  height: 45px;
 }
 
 /*메이드 영역*/
@@ -307,6 +323,7 @@
 
 #main .ourmade .ourmade_content .made .made_infor {
   position: absolute;
+  z-index: 2;
   left: 50%;
   top: -150px;
   transform: translateX(-50%);
@@ -317,6 +334,15 @@
   padding: 10px;
   border-radius: 10px;
   background: #E9E9E9;
+}
+
+#main .ourmade .ourmade_content .made .made_infor a {
+  display: flex;
+  flex-wrap: inherit;
+  align-items: center;
+  justify-content: space-between;
+  gap: inherit;
+  width: 100%;
 }
 
 #main .ourmade .ourmade_content .made .made_infor img {
@@ -378,7 +404,14 @@
   user-select: none;
 }
 
-#main .made_right .made_tile p{
+#main .made_right .made_tile button {
+  display: block;
+  width: 100%;
+  cursor: pointer;
+}
+
+#main .made_right .made_tile span{
+  display: block;
   font-size:2.0rem;
 }
 
@@ -592,15 +625,18 @@
 }
 
 #main .customer .inquiry_list a p {
+  min-width: 0;
   font-size: 2.0rem;
-  line-height: 0;
+  line-height: 1.4;
 }
 
 #main .customer .inquiry_list a p img {
   margin-left: 15px;
+  vertical-align: middle;
 }
 
 #main .customer .inquiry_list a span {
+  flex-shrink: 0;
   margin-right: 5px;
   font-size: 1.8rem;
   opacity: 0.8;
@@ -612,16 +648,20 @@
 }
 
 #main .customer .calc {
+  display: block;
+  width: 100%;
   height: 180px;
   padding: 48px 35px;
   border-radius: 0 20px 0 20px;
   overflow: hidden;
   background: #003975 url(../images/main/icon_calculator.png) right 38px top 20px no-repeat;
   color: #fff;
+  text-align: left;
   cursor: pointer;
 }
 
-#main .customer .calc p {
+#main .customer .calc span {
+  display: block;
   margin-bottom: 15px;
   font-size: 2.5rem;
   font-weight: 500;
@@ -658,117 +698,10 @@
   font-weight: 500;
 }
 
-/*면적계산기 팝업*/
-#main .customer .calc_popup {
-  display: none;
-  position: fixed;
-  left: 0;
-  top: 0;
-  z-index: 999;
-  width: 100%;
-  height: 100%;
-  background: rgba(0,0,0,0.5);
-}
-
-#main .customer .calc_popup .calcpop_wrap {
-  position: absolute;
-  left: 50%;
-  top: 50%;
-  transform: translate(-50%, -50%);
-  width: 1270px;
-  border-radius: 20px;
-  overflow: hidden;
-  background: #fff;
-}
-
-#main .customer .calc_popup .calcpop_wrap .calc_head {
-  padding: 40px 35px;
-  background: #003975;
-  font-size: 4.5rem;
-  color: #fff;
-}
-
-#main .customer .calc_popup .calcpop_wrap .calc_content {
-  padding: 0 20px;
-  height: 650px;
-  overflow-y: auto;
-}
-
-#main .customer .calc_popup .calcpop_wrap table {
-  width: 1200px;
-  margin: 80px auto;
-}
-
-#main .customer .calc_popup .calcpop_wrap table tbody {
-  border-top: 2px solid #003975;
-  border-bottom: 2px solid #003975;
-}
-
-#main .customer .calc_popup .calcpop_wrap table caption {
-  margin-bottom: 50px;
-  font-size: 4.5rem;
-  font-weight: 500;
-  text-align: left;
-}
-
-#main .customer .calc_popup .calcpop_wrap table th, #main .customer .calc_popup .calcpop_wrap table td {
-  padding: 30px 20px;
-  font-size: 2.0rem;
-  font-weight: 300;
-}
-
-#main .customer .calc_popup .calcpop_wrap table th {
-  width: 150px;
-  border: 1px solid #ddd;
-  border-left: none;
-}
-
-#main .customer .calc_popup .calcpop_wrap table th span {
-  font-size: 2.0rem;
-}
-
-#main .customer .calc_popup .calcpop_wrap table .tdm {
-  width: calc((100% - 300px) / 2);
-}
-
-#main .customer .calc_popup .calcpop_wrap table .cen {
-  width: 150px;
-}
-
-#main .customer .calc_popup .calcpop_wrap table tr:nth-child(1) {
-  border-bottom: 1px solid #ddd;
-}
-
-#main .customer .calc_popup .calcpop_wrap table input {
-  padding: 10px 0;
-  border: 1px solid #ddd;
-  border-radius: 10px;
-}
-
-#main .customer .calc_popup .calcpop_wrap table #btn01, #main .customer .calc_popup .calcpop_wrap table #btn02 {
-  padding: 22px 30px;
-  border-radius: 10px;
-  background: #39B54A;
-  font-size: 2.0rem;
-  color: #fff;
-  text-align: center;
-}
-
-#main .customer .calc_popup .calcpop_wrap .calc_content .close {
-  position: absolute;
-  right: 68px;
-  bottom: 48px;
-  padding: 30px 55px;
-  border-radius: 10px;
-  overflow: hidden;
-  background: #f0f0f0;
-  font-size: 2.5rem;
-  cursor: pointer;
-  user-select: none;
-}
-
-#main .customer .calc_popup .calcpop_wrap span.mo_close {
-  display: none;
+#main .customer .call a {
+  display: inline;
+  color: inherit;
+  font: inherit;
 }
 
 /*회사가치, 대리점, 오시는길 영역*/
@@ -885,28 +818,6 @@
   #main .customer .call i {
     font-size: 2.5rem;
     font-weight: 500;
-  }
-
-  /*면적계산기 팝업*/
-  #main .customer .calc_popup .calcpop_wrap {
-    width: 90%;
-  }
-
-  #main .customer .calc_popup .calcpop_wrap table {
-    width: 100%;
-    margin: 80px auto;
-  }
-
-  #main .customer .calc_popup .calcpop_wrap table th {
-    width: 140px;
-  }
-
-  #main .customer .calc_popup .calcpop_wrap table .tdm {
-    width: calc((100% - 280px) / 2);
-  }
-
-  #main .customer .calc_popup .calcpop_wrap table .cen {
-    width: 140px;
   }
 
 }
@@ -1068,7 +979,13 @@
   #main .made_right .made_tile li {
     width: calc((100% - 20px) / 2);
   }
-  #main .made_right .made_tile p{
+  #main .made_right .made_tile button {
+  display: block;
+  width: 100%;
+  cursor: pointer;
+}
+
+#main .made_right .made_tile span{
     font-size:2.0rem;
   }
 
@@ -1095,11 +1012,13 @@
   /*면적계산기 영역*/
   #main .customer .inquiry {
     width: 550px;
+    max-width: calc(100% - 275px);
   }
 
   #main .customer .inquiry_list a p {
     display: inline-block;
-    width: 400px;
+    width: auto;
+    min-width: 0;
     overflow: hidden;
     white-space: nowrap;
     text-overflow: ellipsis;
@@ -1109,6 +1028,7 @@
 
   #main .customer .helpful {
     width: calc(100% - 600px);
+    min-width: 245px;
   }
 
   #main .customer .calc {
@@ -1124,29 +1044,6 @@
     margin-top: 28px;
     background: none;
   }
-
-  /*면적계산기 팝업*/
-  #main .customer .calc_popup .calcpop_wrap {
-    width: 90%;
-  }
-
-  #main .customer .calc_popup .calcpop_wrap table {
-    width: 100%;
-    margin: 80px auto;
-  }
-
-  #main .customer .calc_popup .calcpop_wrap table th {
-    width: 140px;
-  }
-
-  #main .customer .calc_popup .calcpop_wrap table .tdm {
-    width: calc((100% - 280px) / 2);
-  }
-
-  #main .customer .calc_popup .calcpop_wrap table .cen {
-    width: 140px;
-  }
-
 
 }
 
@@ -1355,6 +1252,7 @@
 
   #main .ourmade .ourmade_content .made .made_infor .close {
     display: block;
+    cursor: pointer;
     margin: 25px auto 0;
     padding: 10px 15px; 
     font-size: 1.8rem;
@@ -1397,7 +1295,7 @@
     margin-bottom: 10px;
   }
 
-  #main .made_right .made_tile p {
+  #main .made_right .made_tile span {
     font-size: 1.5rem;
   }
 
@@ -1488,6 +1386,7 @@
   #main .customer .inquiry {
     position: relative;
     width: 888px;
+    max-width: 100%;
     margin-bottom: 80px;
   }
 
@@ -1504,9 +1403,10 @@
     display: flex;
     justify-content: space-between;
     width: 100%;
+    min-width: 0;
   }
 
-  #main .customer .helpful>div.help {
+  #main .customer .helpful>.help {
     width: calc((100% - 32px) / 2);
     height: 218px;
   }
@@ -1519,7 +1419,7 @@
     cursor: pointer;
   }
 
-  #main .customer .calc p {
+  #main .customer .calc span {
     margin-bottom: 15px;
     font-size: 2.5rem;
     font-weight: 500;
@@ -1555,114 +1455,6 @@
     font-size: 2.5rem;
     font-weight: 500;
   }
-
-  /*면적계산기 팝업*/
-  .calc_popup table,
-  .calc_popup thead,
-  .calc_popup tbody,
-  .calc_popup th,
-  .calc_popup td,
-  .calc_popup tr {
-    display: block;
-    width: 100%;
-  }
-
-  #main .customer .calc_popup .calcpop_wrap {
-    width: 90%;
-  }
-
-  #main .customer .calc_popup .calcpop_wrap span.mo_close {
-    position: relative;
-    display: block;
-  }
-
-  #main .customer .calc_popup .calcpop_wrap span.mo_close::before {
-    content: "";
-    position: absolute;
-    right: 0px;
-    top: 66px;
-    display: block;
-    width: 50px;
-    height: 6px;
-    margin-right: 31px;
-    border-radius: 50px;
-    background: #fff;
-    transform: rotate(45deg);
-  }
-
-  #main .customer .calc_popup .calcpop_wrap span.mo_close::after {
-    content: "";
-    position: absolute;
-    right: 0px;
-    top: 66px;
-    display: block;
-    width: 50px;
-    height: 6px;
-    margin-right: 31px;
-    border-radius: 50px;
-    background: #fff;
-    transform: rotate(-45deg);
-  }
-
-  #main .customer .calc_popup .calcpop_wrap .calc_head {
-    width: 100%;
-    padding: 40px 25px;
-    font-size: 3.5rem;
-  }
-
-  #main .customer .calc_popup .calcpop_wrap .calc_content {
-    padding: 0 20px;
-    height: 550px;
-    overflow-y: auto;
-  }
-
-  #main .customer .calc_popup .calcpop_wrap table {
-    display: block;
-    width: 100%;
-    margin: 35px auto;
-  }
-
-  #main .customer .calc_popup .calcpop_wrap table tbody {
-    border-top: none;
-    border-bottom: none;
-  }
-
-  #main .customer .calc_popup .calcpop_wrap table caption {
-    display: block;
-    font-size: 3.5rem;
-  }
-
-  #main .customer .calc_popup .calcpop_wrap table th {
-    display: block;
-    width: 100%;
-    border-top: 2px solid #003975;
-    background: rgba(0, 57, 117, 0.1);
-  }
-
-  #main .customer .calc_popup .calcpop_wrap table th span {
-    font-size: 2.4rem;
-  }
-
-  #main .customer .calc_popup .calcpop_wrap table .tdm{
-    display: block;
-    width: 100%;
-    font-size: 2.2rem;
-  }
-
-  #main .customer .calc_popup .calcpop_wrap table .tdm input {
-    width: calc(100% - 200px);
-    font-size: 2.2rem;
-  }
-
-  #main .customer .calc_popup .calcpop_wrap table .cen {
-    display: block;
-    margin: -25px auto;
-  }
-
-  #main .customer .calc_popup .calcpop_wrap .calc_content .close {
-    display: none;
-  }
-
 
   /*회사가치, 대리점, 오시는길 영역*/
   #main .value {
@@ -1782,6 +1574,9 @@
   
   #main .product .product_title .tabs li {
     width: calc(100% / 2);
+  }
+
+  #main .product .product_title .tabs li button {
     padding: 20px 0px;
     font-size: 2.0rem;
     text-align: center;
@@ -1892,6 +1687,7 @@
 
   #main .ourmade .ourmade_content .made .made_infor .close {
     display: block;
+    cursor: pointer;
     margin: 0 auto 0;
     padding: 15px 15px; 
     font-size: 1.7rem;
@@ -1935,7 +1731,7 @@
     margin-bottom: 10px;
   }
 
-  #main .made_right .made_tile p {
+  #main .made_right .made_tile span {
     font-size: 1.5rem;
   }
 
@@ -1990,47 +1786,6 @@
   #main .customer .call {
     background: none;
   }
-
-  /*면적계산기 팝업*/
-  #main .customer .calc_popup .calcpop_wrap span.mo_close::before {
-    content: "";
-    position: absolute;
-    right: 0px;
-    top: 60px;
-    width: 55px;
-    height: 6px;
-    margin-right: 31px;
-  }
-
-  #main .customer .calc_popup .calcpop_wrap span.mo_close::after {
-    content: "";
-    position: absolute;
-    right: 0px;
-    top: 60px;
-    width: 55px;
-    height: 6px;
-    margin-right: 31px;
-  }
-
-  #main .customer .calc_popup .calcpop_wrap .calc_head {
-    padding: 40px 35px;
-    background: #003975;
-    font-size: 3.5rem;
-    color: #fff;
-  }
-
-  #main .customer .calc_popup .calcpop_wrap table caption {
-    margin-bottom: 50px;
-    font-size: 3.5rem;
-    font-weight: 500;
-    text-align: left;
-  }
-
-  #main .customer .calc_popup .calcpop_wrap table .tdm input {
-    width: calc(100% - 150px);
-    font-size: 2.2rem;
-  }
-
 
 }
 
@@ -2125,6 +1880,9 @@
   
   #main .product .product_title .tabs li {
     width: calc(100% / 2);
+  }
+
+  #main .product .product_title .tabs li button {
     padding: 10px 0px;
     font-size: 2.0rem;
   }
@@ -2220,7 +1978,7 @@
   }
 
   /*면적계산기 영역*/
-  #main .customer .helpful>div.help {
+  #main .customer .helpful>.help {
     width: calc((100% - 10px) / 2);
     height: 130px;
   }
@@ -2233,7 +1991,7 @@
     background: #003975;
   }
 
-  #main .customer .calc p {
+  #main .customer .calc span {
     margin-bottom: 5px;
     font-size: 1.8rem;
   }
@@ -2266,102 +2024,6 @@
   #main .customer .call i {
     font-size: 1.8rem;
   }
-
-  /*면적계산기 팝업*/
-  #main .customer .calc_popup .calcpop_wrap table .tdm input {
-    width: 125px;
-    font-size: 2.2rem;
-  }
-
-  #main .customer .calc_popup .calcpop_wrap span.mo_close::before {
-    content: "";
-    position: absolute;
-    right: 0px;
-    top: 64px;
-    width: 42px;
-    height: 6px;
-    margin-right: 31px;
-  }
-
-  #main .customer .calc_popup .calcpop_wrap span.mo_close::before {
-    content: "";
-    position: absolute;
-    right: 0px;
-    top: 40px;
-    width: 29px;
-    height: 4px;
-    margin-right: 31px;
-  }
-
-  #main .customer .calc_popup .calcpop_wrap span.mo_close::after {
-    content: "";
-    position: absolute;
-    right: 0px;
-    top: 40px;
-    width: 29px;
-    height: 4px;
-    margin-right: 31px;
-  }
-
-  #main .customer .calc_popup .calcpop_wrap .calc_head {
-    padding: 22px 35px;
-    background: #003975;
-    font-size: 2.5rem;
-    color: #fff;
-  }
-
-  #main .customer .calc_popup .calcpop_wrap .calc_content {
-    height: 360px;
-  }
-
-  #main .customer .calc_popup .calcpop_wrap table {
-    margin: 21px auto;
-  }
-
-  #main .customer .calc_popup .calcpop_wrap table caption {
-    margin-bottom: 25px;
-    font-size: 2.5rem;
-    font-weight: 500;
-    text-align: left;
-  }
-
-  #main .customer .calc_popup .calcpop_wrap table th {
-    line-height: 0;
-  }
-
-  #main .customer .calc_popup .calcpop_wrap table .tdm{
-    display: block;
-    width: 100%;
-    margin: -10px 0;
-    font-size: 1.8rem;
-  }
-
-  #main .customer .calc_popup .calcpop_wrap table .tdm input {
-    font-size: 1.8rem;
-  }
-
-  #main .customer .calc_popup .calcpop_wrap table .tdm input#p1 {
-    width: calc(100% - 30px);
-  }
-
-  #main .customer .calc_popup .calcpop_wrap table .tdm input#m1 {
-    width: calc(100% - 115px);
-  }
-
-  #main .customer .calc_popup .calcpop_wrap table .tdm input#p2 {
-    width: calc(100% - 30px);
-  }
-
-  #main .customer .calc_popup .calcpop_wrap table .tdm input#m2 {
-    width: calc(100% - 115px);
-  }
-
-  #main .customer .calc_popup .calcpop_wrap table #btn01, #main .customer .calc_popup .calcpop_wrap table #btn02 {
-    padding: 12px 30px;
-    border-radius: 5px;
-  }
-
-
 
   /*회사가치, 대리점, 오시는길 영역*/
   #main .value {
@@ -2499,6 +2161,9 @@
   
   #main .product .product_title .tabs li {
     width: calc(100% / 2);
+  }
+
+  #main .product .product_title .tabs li button {
     padding: 10px 0px;
     font-size: 2.0rem;
   }
@@ -2619,7 +2284,7 @@
   }
 
   /*면적계산기 영역*/
-  #main .customer .helpful>div.help {
+  #main .customer .helpful>.help {
     width: calc((100% - 10px) / 2);
     height: 130px;
   }
@@ -2632,7 +2297,7 @@
     background: #003975;
   }
 
-  #main .customer .calc p {
+  #main .customer .calc span {
     margin-bottom: 5px;
     font-size: 1.8rem;
   }
@@ -2665,93 +2330,6 @@
   #main .customer .call i {
     font-size: 1.8rem;
   }
-
-  /*면적계산기 팝업*/
-  #main .customer .calc_popup .calcpop_wrap table .tdm input {
-    width: 125px;
-    font-size: 2.2rem;
-  }
-
-  #main .customer .calc_popup .calcpop_wrap span.mo_close::before {
-    content: "";
-    position: absolute;
-    right: 0px;
-    top: 64px;
-    width: 42px;
-    height: 6px;
-    margin-right: 31px;
-  }
-
-  #main .customer .calc_popup .calcpop_wrap span.mo_close::before {
-    content: "";
-    position: absolute;
-    right: 0px;
-    top: 35px;
-    width: 25px;
-    height: 4px;
-    margin-right: 31px;
-  }
-
-  #main .customer .calc_popup .calcpop_wrap span.mo_close::after {
-    content: "";
-    position: absolute;
-    right: 0px;
-    top: 35px;
-    width: 25px;
-    height: 4px;
-    margin-right: 31px;
-  }
-
-  #main .customer .calc_popup .calcpop_wrap .calc_head {
-    padding: 22px 25px;
-    background: #003975;
-    font-size: 2.0rem;
-    color: #fff;
-  }
-
-  #main .customer .calc_popup .calcpop_wrap .calc_content {
-    height: 360px;
-  }
-
-  #main .customer .calc_popup .calcpop_wrap table {
-    margin: 21px auto;
-  }
-
-  #main .customer .calc_popup .calcpop_wrap table caption {
-    margin-bottom: 25px;
-    font-size: 1.8rem;
-    font-weight: 500;
-    text-align: left;
-  }
-
-  
-  #main .customer .calc_popup .calcpop_wrap table th {
-    line-height: 0;
-  }
-
-  #main .customer .calc_popup .calcpop_wrap table th span {
-    font-size: 1.8rem;
-  }
-
-  #main .customer .calc_popup .calcpop_wrap table .tdm{
-    display: block;
-    width: 100%;
-    margin: -13px 0;
-    font-size: 1.4rem;
-  }
-
-  #main .customer .calc_popup .calcpop_wrap table .tdm input {
-    font-size: 1.4rem;
-  }
-
-  #main .customer .calc_popup .calcpop_wrap table #btn01, #main .customer .calc_popup .calcpop_wrap table #btn02 {
-    margin: -12px 0;
-    padding: 12px 30px;
-    border-radius: 5px;
-    font-size: 1.5rem;
-  }
-
-
 
   /*회사가치, 대리점, 오시는길 영역*/
   #main .value {
@@ -2914,6 +2492,9 @@
   
   #main .product .product_title .tabs li {
     width: calc(100% / 2);
+  }
+
+  #main .product .product_title .tabs li button {
     padding: 10px 0px;
     font-size: 2.0rem;
   }
@@ -3139,7 +2720,7 @@
     margin-bottom: 10px;
   }
 
-  #main .made_right .made_tile p {
+  #main .made_right .made_tile span {
     font-size: 1.5rem;
   }
 
@@ -3242,7 +2823,7 @@
   }
 
   /*면적계산기 영역*/
-  #main .customer .helpful>div.help {
+  #main .customer .helpful>.help {
     width: calc((100% - 10px) / 2);
     height: 130px;
   }
@@ -3255,7 +2836,7 @@
     background: #003975;
   }
 
-  #main .customer .calc p {
+  #main .customer .calc span {
     margin-bottom: 5px;
     font-size: 1.8rem;
   }

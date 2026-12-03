@@ -25,9 +25,10 @@ section h4::before{
   top:50%;
   left:0;
   transform:translateY(-50%);
-  width:30px;
-  height:30px;
-  background:url("../images/common/bulet.png") no-repeat;
+  width:12px;
+  height:12px;
+  border-radius:50%;
+  background:#39B54A;
 }
 .letter{
   letter-spacing:0;
@@ -49,7 +50,8 @@ section h4::before{
 #container .sub_visual .img{
   width:100%;
   height:360px;  
-  background:url("../images/sub/01_products/01_tile_subvisual.jpg") no-repeat;
+  background-image:url("../images/sub/01_products/01_tile_subvisual.jpg");
+  background-repeat:no-repeat;
   background-size:cover;
   animation:scale-up-down 2s ease-in-out alternate;
 }
@@ -101,7 +103,7 @@ section h4::before{
 
 #container .sub_depth .lnb_inner #lnb > li > a{
   position:relative;
-  padding:25px 0 25px 30px;
+  padding:25px 48px 25px 30px;
   font-size:2.2rem;
   background-color:#f4f4f4;
 }
@@ -246,10 +248,10 @@ section h4::before{
   transform:translateY(-50%);
 }
 #container .color_chart .swiper-button-next{
-  right:-60px;
+  right:0;
 }
 #container .color_chart .swiper-button-prev{
-  left:-60px;        
+  left:0;
 }
 #container .color_chart .swiper-button-next, 
 #container .color_chart .swiper-button-prev{
@@ -410,9 +412,10 @@ section h4::before{
   border-style:solid;
   border-width:7px 6px 0px 6px;
   border-color:#252525 transparent transparent transparent;
+  pointer-events:none;
 }
 .search_box .select_area select{
-  padding:16px 20px 16px 10px;
+  padding:16px 40px 16px 10px;
   border:none;
   font-size:1.8rem;
   font-family:"Escoredream", sans-serif;
@@ -429,6 +432,8 @@ section h4::before{
   width:100%;
 }
 .search_box .submit_box input{
+  width:100%;
+  min-width:0;
   font-family:"Escoredream", sans-serif;
   font-size:1.8rem;
   color:#999;
@@ -436,6 +441,7 @@ section h4::before{
   border:none;
 }
 .search_box .submit_box button{
+  flex-shrink:0;
   padding:15px;
   background:url("../images/common/icon_search.png") no-repeat 50% 50%;
   text-indent:-9999em;
@@ -451,7 +457,7 @@ ul.paging{
   column-gap:10px;
   margin-top:100px;
 }
-ul.paging li a{
+ul.paging li a, ul.paging li span{
   padding:0 10px;
   text-align:center;
   color:#999;
@@ -460,6 +466,68 @@ ul.paging li a{
 ul.paging li.on a{
   color:#2b2b2b;
   font-weight:600;
+}
+.search_empty, .form_status{
+  margin:20px 0;
+  font-size:1.6rem;
+  line-height:1.6;
+}
+.form_status a{
+  display:inline;
+  font-size:inherit;
+  text-decoration:underline;
+}
+.bbs tr[id]{
+  scroll-margin-top:100px;
+}
+.entry_dialog{
+  width:720px;
+  max-width:calc(100% - 40px);
+  max-height:calc(100% - 40px);
+  margin:auto;
+  padding:24px;
+  overflow-y:auto;
+  border:0;
+  border-radius:20px;
+}
+.entry_dialog::backdrop{
+  background:rgba(0,0,0,0.5);
+}
+.entry_dialog h2{
+  margin-bottom:20px;
+  color:#003975;
+  font-size:2.2rem;
+  word-break:keep-all;
+}
+.entry_dialog img{
+  display:block;
+  width:100%;
+  max-height:55vh;
+  object-fit:contain;
+}
+.entry_dialog dl{
+  display:grid;
+  grid-template-columns:auto 1fr;
+  gap:10px 20px;
+}
+.entry_dialog dt, .entry_dialog dd, .entry_dialog p{
+  font-size:1.6rem;
+}
+.entry_dialog dt{
+  color:#555;
+}
+.entry_dialog p{
+  margin-top:15px;
+}
+.entry_dialog button{
+  display:block;
+  margin:20px 0 0 auto;
+  padding:10px 22px;
+  border-radius:10px;
+  background:#003975;
+  color:#fff;
+  font-size:1.6rem;
+  cursor:pointer;
 }
 
 /*고강도타일*/
@@ -621,6 +689,7 @@ ul.paging li.on a{
   color:#555;
   line-height:160%;
   word-break:keep-all;
+  overflow-wrap:break-word;
 }
 
 /*포스턴블럭*/
@@ -669,7 +738,7 @@ ul.paging li.on a{
   width:calc((100% - 50px)/2);
 }
 #container .method_wrap.tile03 .method_inner.tile03 li .txt{
-  padding:30px 180px;
+  padding:30px 50px;
 }
 /*종합비교*/
 #container .spec table.tile03 th,
@@ -792,7 +861,7 @@ ul.paging li.on a{
 }
 /*수입타일*/
 #container .sub_visual.sub_img .img{
-  background: url("../images/sub/01_products/02_tile_subvisual.jpg") no-repeat;
+  background-image:url("../images/sub/01_products/02_tile_subvisual.jpg");
 }
 #container .sub_tite.tile08 .img{
   background:url("../images/sub/01_products/02_01tile/02_01tile_subtite_img.png") no-repeat;
@@ -814,7 +883,7 @@ ul.paging li.on a{
 /*제품정보*/
 /*시험성적서*/
 #container .sub_visual.productinfo .img{
-  background:url("../images/sub/02_productinfo/02_testreport_subvisual.jpg") no-repeat;
+  background-image:url("../images/sub/02_productinfo/02_testreport_subvisual.jpg");
 }
 #container .cond_wrap{
   display:flex;
@@ -931,6 +1000,7 @@ ul.paging li.on a{
   margin-top:30px;
   font-size:2.5rem;
   text-align:center;
+  overflow-wrap:break-word;
 }
 #container .cert_img ul.cert_list li p i{
   margin-top:0;
@@ -938,7 +1008,7 @@ ul.paging li.on a{
 }
 /*시공납품*/
 #container .sub_visual.const .img{
-  background:url("../images/sub/03_construction/03_const_subvisual.jpg") no-repeat;
+  background-image:url("../images/sub/03_construction/03_const_subvisual.jpg");
 }
 #container .bbs table{
   margin-top:50px;
@@ -984,7 +1054,7 @@ ul.paging li.on a{
 /*고객지원*/
 /*고객문의*/
 #container .sub_visual.customer .img {
-  background: url("../images/sub/05_customer/05_customer_subvisual01.jpg") no-repeat;
+  background-image:url("../images/sub/05_customer/05_customer_subvisual01.jpg");
 }
 #container .bbs table.customer tr th:nth-of-type(2){
   width:50%;
@@ -1010,7 +1080,7 @@ ul.paging li.on a{
 }
 /*대리점*/
 #container .sub_visual.customer_01 .img {
-  background:url("../images/sub/05_customer/05_customer_subvisual02.jpg") no-repeat;
+  background-image:url("../images/sub/05_customer/05_customer_subvisual02.jpg");
 }
 #container .spec.customer table thead tr th:nth-child(1){
   width:8%;
@@ -1034,7 +1104,7 @@ ul.paging li.on a{
 }
 /*담당자안내*/
 #container .sub_visual.customer_02 .img {
-  background: url("../images/sub/05_customer/05_customer_subvisual03.jpg") no-repeat;
+  background-image:url("../images/sub/05_customer/05_customer_subvisual03.jpg");
 }
 #container .customer_list > ul{
   display:flex;
@@ -1441,7 +1511,7 @@ ul.paging li.on a{
 /*지우*/
 /*04_01_ceo인사말*/
 #container .sub_visual.ceo .img{
-  background:url("../images/sub/04_about/01_ceo/subvisual.jpg") no-repeat;
+  background-image:url("../images/sub/04_about/01_ceo/subvisual.jpg");
 }
 #container .sub_about .text_box {
   padding: 100px 0;
@@ -1506,7 +1576,7 @@ ul.paging li.on a{
 
 /*04_02_회사연혁*/
 #container .sub_visual.history .img{ 
-  background:url("../images/sub/04_about/02_history/subvisual.jpg") no-repeat;
+  background-image:url("../images/sub/04_about/02_history/subvisual.jpg");
 }
 #container .company_history {
   position: relative;
@@ -1540,7 +1610,7 @@ ul.paging li.on a{
 #container .company_history .history_text h5 {
   font-size: 4.5rem;
   font-weight: 500;
-  line-height: 0.8;
+  line-height: 1.3;
 }
 #container .company_history .history_text .text {
   display: flex;
@@ -1552,7 +1622,7 @@ ul.paging li.on a{
 #container .company_history .history_text .text strong {
   display: block;
   font-size: 2.5rem;
-  line-height: 1;
+  line-height: 1.2;
 }
 #container .company_history .history_text .text p {
   margin-top: -5px;
@@ -1564,7 +1634,8 @@ ul.paging li.on a{
 
 /*04_03_조직도*/
 #container .sub_visual.organization .img{
-  background:url("../images/sub/04_about/03_organization/subvisual.jpg") 0 center / cover no-repeat;
+  background-image:url("../images/sub/04_about/03_organization/subvisual.jpg");
+  background-position:left center;
 }
 #container .org img {
   display: block;
@@ -1573,7 +1644,7 @@ ul.paging li.on a{
 
 /*04_04_생산공정*/
 #container .sub_visual.system .img{
-  background:url("../images/sub/04_about/04_production/subvisual.jpg") no-repeat;
+  background-image:url("../images/sub/04_about/04_production/subvisual.jpg");
 }
 /*기계설비현황*/
 #container .machine_system .machine {
@@ -1643,7 +1714,7 @@ ul.paging li.on a{
 
 /*04_05_채용정보*/
 #container .sub_visual.jobs .img{ 
-  background:url("../images/sub/04_about/05_jobs/subvisual.jpg") no-repeat;
+  background-image:url("../images/sub/04_about/05_jobs/subvisual.jpg");
 }
 #container .job_intro .text_box p {
   font-size: 2.5rem;
@@ -1760,6 +1831,7 @@ ul.paging li.on a{
   font-size: 2.2rem;
   text-align: center;
   word-break: keep-all;
+  overflow-wrap: break-word;
 }
 
 /*복리후생*/
@@ -1781,7 +1853,8 @@ ul.paging li.on a{
 
 /*04_06_오시는길*/
 #container .sub_visual.map .img{  
-  background:url("../images/sub/04_about/06_map/subvisual.jpg") 0 center / cover no-repeat;
+  background-image:url("../images/sub/04_about/06_map/subvisual.jpg");
+  background-position:left center;
 }
 #container .map_tabs {
   display: flex;
@@ -1802,6 +1875,15 @@ ul.paging li.on a{
   border-radius: 50px;
   font-weight: 500;
   color: #fff;
+}
+
+#container .map_tabs button {
+  display:block;
+  width:100%;
+  height:100%;
+  color:inherit;
+  font:inherit;
+  cursor:pointer;
 }
 #container .map_container iframe {
   width: 100%;
@@ -1850,13 +1932,13 @@ ul.paging li.on a{
 
 /*04_07_회사전경*/
 #container .sub_visual.company_view .img{ 
-  background:url("../images/sub/04_about/07_introgallery/subvisual.jpg") no-repeat;
+  background-image:url("../images/sub/04_about/07_introgallery/subvisual.jpg");
 }
 
 
 /*06_02_이메일무단수집거부*/
 #container .sub_visual.email .img{ 
-  background:url("../images/sub/06_policy/policy/subvisual.jpg") no-repeat;
+  background-image:url("../images/sub/06_policy/policy/subvisual.jpg");
 }
 #container .email_wrap .text_box {
   margin: 0 auto;

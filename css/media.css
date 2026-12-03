@@ -79,7 +79,7 @@
     width:48%;
   }  
   #container .sub_depth .lnb_inner #lnb > li > a{
-    padding:30px 0 30px 30px;
+    padding:30px 48px 30px 30px;
   }
   #container .sub_depth .lnb_inner #lnb ul.depth2{
     font-size:1.8rem;
@@ -491,6 +491,7 @@
   }
   #container ul.report_wrap li p, #container ul.report_wrap li p i{
     font-size:2.0rem;
+    overflow-wrap:break-word;
   }
   /*인증서*/
   #container .cert_tite p{
@@ -565,7 +566,7 @@
     width:65%;
   }
   #container .sub_depth .lnb_inner #lnb > li > a{
-    padding:25px 0 25px 30px;
+    padding:25px 48px 25px 30px;
   }
   #container .sub_depth .lnb_inner #lnb ul.depth2{
     font-size:1.8rem;
@@ -974,7 +975,7 @@
   }
   #container .sub_depth .lnb_inner #lnb > li > a{
     font-size:1.8rem;
-    padding: 20px 0 20px 30px;
+    padding: 20px 48px 20px 30px;
   }
   #container .sub_depth .lnb_inner #lnb > li:nth-child(2){
     display:none;
@@ -1012,11 +1013,10 @@
     font-size:2.2rem;
   }
   section h4::before{
-    width:20px;
-    height:20px;
-    background-size:contain;
+    width:8px;
+    height:8px;
   }
-  ul.paging li a{
+  ul.paging li a, ul.paging li span{
     font-size:1.8rem;
   }
    /*석재타일*/
@@ -1120,7 +1120,7 @@
     font-size:1.2rem;
   }
   .search_box .submit_box input{
-    padding:10px 80px 10px 5px; 
+    padding:10px 5px; 
     text-indent:5px;
   }
   .search_box .select_area select{
@@ -1140,11 +1140,8 @@
   }
   #container .gallery_wrap ul.gallery li .txt p{
     font-size:1.3rem;
-    display:-webkit-box;
-    -webkit-box-orient:vertical;
-    -webkit-line-clamp:2;
     white-space:normal;
-    text-overflow:ellipsis;     
+    overflow-wrap:break-word;
   }
   #container .gallery_wrap ul.gallery li .txt strong{
     display:block;
@@ -1580,7 +1577,7 @@
   #container .company_history .history_text h5 {
     font-size: 2.5rem;
     font-weight: 500;
-    line-height: 0.8;
+    line-height: 1.3;
   }
   #container .company_history .history_text .text {
     column-gap: 10px;
@@ -1812,7 +1809,7 @@
   ul.paging{
     margin-top:50px;
   }
-  ul.paging li a{
+  ul.paging li a, ul.paging li span{
     font-size:1.6rem;
   }
   /*서브타이틀*/
@@ -1832,7 +1829,7 @@
     font-size:1.6rem;
   }
   #container .sub_depth .lnb_inner #lnb > li:last-child > a{
-    padding:15px 0 15px 30px;
+    padding:15px 48px 15px 30px;
   }
   /*서브이미지*/
   #container .sub_tite .text_box{
@@ -1862,7 +1859,7 @@
     background-color:#f4f4f4;
   }
   .search_box .submit_box input {
-    padding: 10px 35px;
+    padding:10px 5px;
   }
   #container .gallery_wrap ul.gallery{
     gap:30px 10px;

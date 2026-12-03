@@ -26,6 +26,10 @@ em, i, address {
   font-style: normal;
 }
 
+[hidden] {
+  display: none !important;
+}
+
 button {
   border: 0;
   background-color: transparent;
