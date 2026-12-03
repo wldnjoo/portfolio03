@@ -13,8 +13,8 @@
   <link rel="stylesheet" href="../css/swiper-bundle.min.css">
   <link rel="stylesheet" href="../css/aos.css">
   <link rel="stylesheet" href="../css/media.css"> 
-  <link rel="shortcut icon" href="../images/common/favicon.ico" type="image/x-icon">
-  <link rel="icon" href="../images/common/favicon.ico" type="image/x-icon">  
+  <link rel="shortcut icon" href="../images/main/logo.png" type="image/png">
+  <link rel="icon" href="../images/main/logo.png" type="image/png">  
   <title>회사소개-오시는길</title>
 </head>
 <body>
@@ -25,29 +25,29 @@
         <nav>
           <ul class="gnb">
             <li>
-              <a href="#">제품소개</a>
+              <a href="../01_products/01_01tile.html">제품소개</a>
               <ul class="sub_menu">
                 <li><a href="../01_products/01_01tile.html">외장타일</a></li>
-                <li><a href="../01_products/01_02tile.html">수입타일</a></li>
+                <li><a href="../01_products/02_01tile.html">수입타일</a></li>
               </ul>
             </li>
             <li>
-              <a href="#">제품정보</a>
+              <a href="../02_productinfo/01_testreport.html">제품정보</a>
               <ul class="sub_menu">
-                <li><a href="../02_productinfo/01_testreport">시험성적서</a></li>
+                <li><a href="../02_productinfo/01_testreport.html">시험성적서</a></li>
                 <li><a href="../02_productinfo/02_certificate.html">인증서</a></li>
                 <li><a href="../02_productinfo/03_colorsize.html">제품규격</a></li>
               </ul>
             </li>
             <li>
-              <a href="#">시공납품</a>
+              <a href="../03_construction/01_productcus.html">시공납품</a>
               <ul class="sub_menu">
                 <li><a href="../03_construction/01_productcus.html">납품실적</a></li>
                 <li><a href="../03_construction/02_productgallery.html">시공사진</a></li>
               </ul>
             </li>
             <li class="on">
-              <a href="#">회사소개</a>
+              <a href="../04_about/01_ceo.html">회사소개</a>
               <ul class="sub_menu">
                 <li><a href="../04_about/01_ceo.html">CEO인사말</a></li>
                 <li><a href="../04_about/02_history.html">회사연혁</a></li>
@@ -59,25 +59,25 @@
               </ul>
             </li>
             <li>
-              <a href="#">고객지원</a>
+              <a href="../05_customer/01_inquiry.html">고객지원</a>
               <ul class="sub_menu">
                 <li><a href="../05_customer/01_inquiry.html">고객문의</a></li>
                 <li><a href="../05_customer/02_agency.html">대리점</a></li>
                 <li><a href="../05_customer/03_contact.html">담당자안내</a></li>
-                <li class="calc_link"><a href="#">면적계산기</a></li>
+                <li class="calc_link"><a href="#area-calculator">면적계산기</a></li>
               </ul>
             </li>
           </ul>
         </nav>
         <div class="header_right">
-          <div class="global"><a href="#"><img src="../images/main/icon_global.png" alt="글로벌 아이콘"></a></div>
+          <div class="global"><a href="https://hkc6700.gobizkorea.com/mini/site/companyProfile.do" lang="en"><img src="../images/main/icon_global.png" alt="Company profile in English"></a></div>
           <div class="media_menu">
-            <div class="hamburger">
+            <button type="button" class="hamburger" aria-label="전체 메뉴" aria-controls="mobile-menu" aria-expanded="false">
               <span></span>
               <span></span>
               <span></span>
-            </div>
-            <ul class="media_gnb">
+            </button>
+            <ul class="media_gnb" id="mobile-menu" inert>
               <li>
                 <a href="#">제품소개</a>
                 <ul class="media_submenu">
@@ -118,7 +118,7 @@
                   <li><a href="../05_customer/01_inquiry.html">고객문의</a></li>
                   <li><a href="../05_customer/02_agency.html">대리점</a></li>
                   <li><a href="../05_customer/03_contact.html">담당자안내</a></li>
-                  <li class="calc_link"><a href="#">면적계산기</a></li>
+                  <li class="calc_link"><a href="#area-calculator">면적계산기</a></li>
                 </ul>
               </li>
             </ul>
@@ -169,12 +169,12 @@
       <section class="google_map mt150 mb150 inner">
         <h4>회사위치</h4>
         <ul class="map_tabs">
-          <li class="on">울산 본사 오시는길</li>
-          <li>서울 영업본부 오시는길</li>
+          <li class="on"><button type="button" aria-pressed="true">울산 본사 오시는길</button></li>
+          <li><button type="button" aria-pressed="false">서울 영업본부 오시는길</button></li>
         </ul>
         <div class="map_wrap">
           <div class="map_container ulsan">
-            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3249.751635593626!2d129.3292767!3d35.4609427!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3567d34fd917f5ef%3A0xfafac7b8875a0c87!2z7ZWc6rWt7JqU7JeFKOyjvCk!5e0!3m2!1sko!2skr!4v1757998195000!5m2!1sko!2skr" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            <iframe title="울산 본사 지도" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3249.751635593626!2d129.3292767!3d35.4609427!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3567d34fd917f5ef%3A0xfafac7b8875a0c87!2z7ZWc6rWt7JqU7JeFKOyjvCk!5e0!3m2!1sko!2skr!4v1757998195000!5m2!1sko!2skr" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
             <div class="map_infor">
               <div>
                 <div class="icon place"></div>
@@ -190,8 +190,8 @@
               </div>
             </div>
           </div>
-          <div class="map_container seoul">
-            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1118.9019794452868!2d127.03197932725928!3d37.514221886941066!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x357ca3f3d867eed1%3A0xca551edade76af88!2z7ZWc6rWt7JqU7JeFKOyjvCk!5e0!3m2!1sko!2skr!4v1757998426147!5m2!1sko!2skr" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          <div class="map_container seoul" hidden>
+            <iframe title="서울 영업본부 지도" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1118.9019794452868!2d127.03197932725928!3d37.514221886941066!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x357ca3f3d867eed1%3A0xca551edade76af88!2z7ZWc6rWt7JqU7JeFKOyjvCk!5e0!3m2!1sko!2skr!4v1757998426147!5m2!1sko!2skr" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
             <div class="map_infor">
               <div>
                 <div class="icon place"></div>
@@ -210,30 +210,30 @@
         </div>
       </section>
       <!--면적 계산기-->
-      <div class="calc_popup">
+      <div class="calc_popup" id="area-calculator" role="dialog" aria-modal="true" aria-labelledby="calc-title">
         <div class="calcpop_wrap">
-          <span class="mo_close"></span>
-          <div class="calc_head">면적계산기</div>
+          <button type="button" class="mo_close" aria-label="면적계산기 닫기"></button>
+          <div class="calc_head" id="calc-title">면적계산기</div>
           <div class="calc_content">
             <table>
               <caption>넓이단위변환</caption>
               <tbody>
                 <tr>
                   <th scope="row" abbr="평 → m²"><span>평 → m²</span></th>
-                  <td class="tdm"><input type="text" id="p1"> 평</td>
-                  <td class="cen"><a href="javascript:;" id="btn01">변환</a></td>
-                  <td class="tdm"><input type="text" id="m1"> 평방미터(m²)</td>
+                  <td class="tdm"><input type="number" id="p1" aria-label="평 입력" inputmode="decimal" min="0" step="any" required> 평</td>
+                  <td class="cen"><button type="button" id="btn01">변환</button></td>
+                  <td class="tdm"><input type="number" id="m1" aria-label="제곱미터 결과" readonly> <span class="calc_unit">평방미터(m²)</span></td>
                 </tr>
                 <tr>
                   <th scope="row" abbr="m² → 평"><span>m² → 평</span></th>
-                  <td class="tdm"><input type="text" id="m2" > 평방미터(m²)</td>
-                  <td class="cen"><a href="javascript:;" id="btn02">변환</a></td>
-                  <td class="tdm"><input type="text" id="p2"> 평</td>
+                  <td class="tdm"><input type="number" id="m2" aria-label="제곱미터 입력" inputmode="decimal" min="0" step="any" required> <span class="calc_unit">평방미터(m²)</span></td>
+                  <td class="cen"><button type="button" id="btn02">변환</button></td>
+                  <td class="tdm"><input type="number" id="p2" aria-label="평 결과" readonly> 평</td>
                 </tr>
               </tbody>
             </table>
-            <div class="close">닫기</div>
           </div>
+          <button type="button" class="close">닫기</button>
         </div>
       </div>
     </main>
